@@ -45,6 +45,7 @@ html[data-fb]{--k:.85}
 .ttl{text-align:center;font-weight:700;font-size:calc(20pt*var(--k));text-decoration:underline;line-height:22pt}
 .r{text-align:right}
 .ind{text-indent:17mm}
+.lbl{display:inline-block;width:16mm}
 .one{display:flex;align-items:baseline;white-space:nowrap;padding-left:17mm}
 .one .fl{min-width:0;line-height:normal;margin:0 1mm}
 .one.n{padding-left:0}
@@ -132,7 +133,7 @@ const ln=(n=1)=>'<div class="ln"></div>'.repeat(n);
 const sigBlock=()=>`<div class="sg"><span class="kr">ควรมิควรแล้วแต่จะกรุณา</span><span>(ลงชื่อ)</span><span class="fl"></span>${(S.sig||S.name||'').trim()?`<span class="nm">(${esc((S.sig||S.name).trim())})</span>`:'<span class="nm">&nbsp;</span>'}</div>`;
 const head=(box,t,gw,gh)=>`<div class="hb">${box}</div>${ln(2)}<div class="gr"><img src="${GR}" style="width:${gw}mm;height:${gh}mm" alt=""></div>${ln()}<div class="ttl">${t}</div>
 <div class="r">เขียนที่ บก.ศฝ.นศท.มทบ.๒๑</div><div class="r">${dt('d','วันที่ ')}</div>${ln()}`;
-const body=(sub,mid)=>`<div>เรื่อง&nbsp;&nbsp;&nbsp;<span class="f">&nbsp;${sub}&nbsp;</span></div><div>เรียน&nbsp;&nbsp;&nbsp;<span class="f">&nbsp;ผบ.ศฝ.นศท.มทบ.๒๑&nbsp;</span></div>${ln()}
+const body=(sub,mid)=>`<div><span class="lbl">เรื่อง</span><span class="f">&nbsp;${sub}&nbsp;</span></div><div><span class="lbl">เรียน</span><span class="f">&nbsp;ผบ.ศฝ.นศท.มทบ.๒๑&nbsp;</span></div>${ln()}
 <div class="one"><span>ด้วยกระผม/ดิฉัน</span><span class="fl" style="flex:1.1">&nbsp;${esc(S.name)}&nbsp;</span><span>ตำแหน่ง</span><span class="fl" style="flex:1">&nbsp;${esc(S.pos)}&nbsp;</span></div>${mid}`;
 const span=()=>`${dt('f','ตั้งแต่วันที่ ')} ${dt('t','จนถึงวันที่ ')} ในระหว่างลานี้ กระผม/ดิฉัน จะไปที่ ${f(S.place,60)} จังหวัด ${f(S.prov,40)} ${dt('g','ในวันที่ ')} และจะกลับ${dt('b','ในวันที่ ')}`;
 const sub=(t,c='')=>t;
