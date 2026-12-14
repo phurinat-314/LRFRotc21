@@ -1,45 +1,41 @@
-function doGet() {
-  return HtmlService.createTemplateFromFile('index').evaluate()
-    .setTitle('บัญชีบันทึกการลากำลังพล ศฝ.นศท.มทบ.21')
-    .addMetaTag('viewport', 'width=device-width, initial-scale=1')
-    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
+// 1. สำหรับรับคำสั่งอ่านข้อมูล (GET) เช่น ?action=getList
+function doGet(e) {
+  try {
+    const action = (e && e.parameter && e.parameter.action) || 'ping';
+
+    if (action === 'getList') {
+      const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('Sheet1');
+      const rows = sheet.getDataRange().getValues();
+      return jsonResponse({ ok: true, data: rows });
+    }
+
+    return jsonResponse({ ok: true, message: 'API is ready' });
+  } catch (err) {
+    return jsonResponse({ ok: false, error: err.message });
+  }
 }
 
-function _file() {
-  const p = PropertiesService.getScriptProperties();
-  const id = p.getProperty('FILE_ID');
-  if (id) return DriveApp.getFileById(id);
-  const f = DriveApp.createFile('leave-data.json', '{}', MimeType.PLAIN_TEXT);
-  p.setProperty('FILE_ID', f.getId());
-  return f;
+// 2. สำหรับรับคำสั่งบันทึก/แก้ไข/ลบข้อมูล (POST)
+function doPost(e) {
+  try {
+    // แปลงข้อมูล JSON ที่หน้าเว็บส่งมา
+    const body = JSON.parse(e.postData.contents);
+    const action = body.action;
+
+    if (action === 'addItem') {
+      const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('Sheet1');
+      sheet.appendRow([new Date(), body.name, body.detail]);
+      return jsonResponse({ ok: true, message: 'บันทึกสำเร็จ' });
+    }
+
+    return jsonResponse({ ok: false, error: 'Unknown action' });
+  } catch (err) {
+    return jsonResponse({ ok: false, error: err.message });
+  }
 }
 
-function getData() { return _file().getBlob().getDataAsString(); }
-
-function checkPass(pass) {
-  const real = PropertiesService.getScriptProperties().getProperty('EDIT_PASS');
-  return !!real && pass === real;
-}
-
-function saveData(json, pass) {
-  if (!checkPass(pass)) throw new Error('รหัสผ่านไม่ถูกต้อง');
-  JSON.parse(json);
-  _file().setContent(json);
-}
-
-const EVIDENCE_FOLDER_ID = '1cKDgkaCcTn0xQf5qYw0zVyWRNZ0fnDda';
-const ALLOWED_EXT = { pdf: 'application/pdf', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', bmp: 'image/bmp' };
-const MAX_BYTES = 5 * 1024 * 1024;
-
-function uploadEvidence(base64Data, originalName, pass) {
-  if (!checkPass(pass)) throw new Error('รหัสผ่านไม่ถูกต้อง');
-  const ext = (originalName.split('.').pop() || '').toLowerCase();
-  if (!ALLOWED_EXT[ext]) throw new Error('รองรับเฉพาะไฟล์ PDF, JPG, PNG, BMP');
-  const bytes = Utilities.base64Decode(base64Data);
-  if (bytes.length > MAX_BYTES) throw new Error('ไฟล์ใหญ่เกิน 5 MB');
-  const stamp = Utilities.formatDate(new Date(), 'Asia/Bangkok', 'yyyyMMdd_HHmmss');
-  const blob = Utilities.newBlob(bytes, ALLOWED_EXT[ext], stamp + '_' + originalName);
-  const file = DriveApp.getFolderById(EVIDENCE_FOLDER_ID).createFile(blob);
-  file.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
-  return { id: file.getId(), url: file.getUrl(), name: file.getName() };
+// ฟังก์ชันช่วยส่งผลลัพธ์กลับเป็น JSON
+function jsonResponse(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj))
+    .setMimeType(ContentService.MimeType.JSON);
 }
