@@ -3,496 +3,206 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>บัญชีบันทึกการลากำลังพล ศฝ.นศท.มทบ.21</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<title>พิมพ์ใบลากิจ ใบลาพักผ่อนประจำปี และใบลาป่วย</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--tx:#1d2330;--mut:#6b7385;--bd:#e3e6ec;--sick:#e5484d;--mat:#d6409f;--pat:#8e4ec6;--pers:#f5a524;--vac:#12a594;--acc:#3e63dd;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161b;--card:#1d2027;--tx:#eceef3;--mut:#9aa1b2;--bd:#2c303a;--acc:#7c99f5;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#14161b;--card:#1d2027;--tx:#eceef3;--mut:#9aa1b2;--bd:#2c303a;--acc:#7c99f5;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--tx);font-family:"Noto Sans Thai","Sarabun",system-ui,sans-serif;line-height:1.5}
-.wrap{max-width:1000px;margin:0 auto;padding:56px 16px 40px}
-header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
-h1{font-size:22px;margin:0}h2{font-size:16px;margin:0 0 12px}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px}
-.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:12px}
-.lbl{color:var(--mut);font-size:13px;display:flex;align-items:center;gap:6px}.dot{width:10px;height:10px;border-radius:50%;flex:none}
-.big{font-size:32px;font-weight:700;line-height:1.2}.big small{font-size:14px;color:var(--mut);font-weight:400}
-.bar{height:8px;background:var(--bd);border-radius:99px;overflow:hidden;margin:8px 0 4px}.bar i{display:block;height:100%;border-radius:99px}
-.sub{font-size:12.5px;color:var(--mut)}
-label{font-size:13px;color:var(--mut);display:block;margin-bottom:3px}
-input,select,button{font:inherit;color:var(--tx)}
-input,select{width:100%;padding:8px 10px;background:var(--bg);border:1px solid var(--bd);border-radius:8px}
-button{cursor:pointer;border:1px solid var(--bd);background:var(--card);border-radius:8px;padding:8px 14px}
-button.p{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:500}
-.form{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));align-items:end}
-.chk{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--mut)}.chk input{width:auto}
-.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px;min-width:640px}
-th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--bd)}th{color:var(--mut);font-weight:500;font-size:13px}
-.tag{padding:2px 9px;border-radius:99px;font-size:12px;color:#fff;white-space:nowrap}
-.x{border:0;background:none;color:var(--mut);padding:2px 8px}.x:hover{color:var(--sick)}
-#team-body tr{user-select:none}
-.empty{text-align:center;color:var(--mut);padding:20px}
-td.aid{text-align:center;font-weight:500;color:var(--acc);background:color-mix(in srgb,var(--acc) 8%,transparent)}
-#team-body td:nth-child(2){white-space:nowrap}
-#team-body td:not(:nth-child(2)), #team th:not(:nth-child(2)){text-align:center}
-#rows td:nth-child(4), table:has(#rows) th:nth-child(4){text-align:center}
-#rows td:nth-child(5), table:has(#rows) th:nth-child(5){text-align:center}
-#rows td:nth-child(6), table:has(#rows) th:nth-child(6){text-align:center}
-details{margin-top:12px}summary{cursor:pointer;color:var(--mut);font-size:14px}
-.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--mut);margin-top:6px}
-.leg span{display:flex;align-items:center;gap:5px}
-a.ev{color:var(--acc);text-decoration:none;white-space:nowrap}a.ev:hover{text-decoration:underline}
-.ev-add{padding:2px 8px;font-size:12px;margin-left:4px}
-body:not(.ro) .ev-none{display:none}
-body.ro .ev-add{display:none!important}
-@media print{.ev-add{display:none!important}.ev-none{display:inline!important}}
-/* โหมดดูอย่างเดียว */
-body.ro #mgcard, body.ro #formcard, body.ro .x{display:none!important}
-body.ro #team-body tr{cursor:pointer!important}
-.po{display:none}
+:root{--bg:#f2f3f5;--panel:#fff;--ink:#1d2330;--mute:#5d6676;--line:#d5d9e0;--acc:#2f5d3a;--accink:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171c;--panel:#1d222a;--ink:#e8eaee;--mute:#9aa3b2;--line:#323946;--acc:#7fc08d;--accink:#102014}}
+:root[data-theme="dark"]{--bg:#14171c;--panel:#1d222a;--ink:#e8eaee;--mute:#9aa3b2;--line:#323946;--acc:#7fc08d;--accink:#102014}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Sarabun','Noto Sans Thai','Tahoma',sans-serif;font-size:16px}
+.app{display:grid;grid-template-columns:360px 1fr;gap:16px;padding:16px;max-width:1300px;margin:0 auto}
+@media(max-width:900px){.app{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+h1{font-size:20px;margin:0 0 4px}.sub{color:var(--mute);font-size:14px;margin:0 0 12px}
+fieldset{border:0;border-top:1px solid var(--line);margin:12px 0 0;padding:10px 0 0}
+legend{font-weight:700;padding:0 6px 0 0;color:var(--acc)}
+label{display:block;font-size:14px;color:var(--mute);margin:8px 0 3px}
+input[type=text],select,textarea{width:100%;font:inherit;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)}
+.dt{display:grid;grid-template-columns:.8fr 1.5fr 1fr;gap:6px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chk{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:15px;margin:6px 0}
+button{font:inherit;font-weight:700;background:var(--acc);color:var(--accink);border:0;border-radius:8px;padding:10px 14px;cursor:pointer;width:100%;margin-top:14px}
+summary{cursor:pointer;color:var(--acc);font-size:14px;margin:8px 0 2px}
+textarea{resize:vertical}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.seg button{margin:0;background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:9px 4px;font-weight:400;font-size:14px;line-height:1.25}
+.seg button.on{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:700}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+.pv{transform-origin:top left}
+.wrap{overflow-x:auto}
+:root{--k:1;--lh:18pt}
+html[data-fb]{--k:.85}
+.sheet{width:210mm;min-height:296.5mm;background:#fff;color:#000;margin:0 auto 16px;padding:15mm 20mm 10mm 20mm;font-family:'TH SarabunIT๙','THSarabunIT๙','TH Sarabun IT๙','TH SarabunIT9','TH Sarabun New','THSarabunNew','TH SarabunPSK','Sarabun',sans-serif;font-size:calc(16pt*var(--k));line-height:var(--lh);box-shadow:0 1px 8px rgba(0,0,0,.25);position:relative;white-space:normal}
+.sheet.off{display:none}
+.ln{height:var(--lh)}
+.hb{position:absolute;left:160.5mm;top:17.7mm;width:35mm;text-align:center;white-space:nowrap}
+.gr{text-align:center;line-height:0}
+.gr img{display:inline-block}
+.ttl{text-align:center;font-weight:700;font-size:calc(20pt*var(--k));text-decoration:underline;line-height:22pt}
+.r{text-align:right}
+.ind{text-indent:17mm}
+.one{display:flex;align-items:baseline;white-space:nowrap;padding-left:17mm}
+.one .fl{min-width:0;line-height:normal;margin:0 1mm}
+.one.n{padding-left:0}
+.one.m{padding-left:30mm}
+.sg{display:grid;grid-template-columns:auto 1fr;align-items:baseline;margin-left:75mm;white-space:nowrap}
+.sg .fl{border-bottom:1px dotted #000;line-height:normal;margin-left:1mm;min-width:40mm}
+.sg .kr{grid-column:1/-1;text-align:center;padding-bottom:6pt}
+.sg .fl::before{content:"\00a0"}
+.sg .nm{grid-column:1/-1;text-align:center}
+.f,.one .fl{border-bottom:1px dotted #000}
+.f.e{display:inline-block}.f.e::before{content:"\00a0"}
+.sig{margin-left:75mm}.sig .c{margin-left:10mm}
+.rule{border-top:.75pt solid #000;margin:0 0 var(--lh)}
+.off2 .ind{text-indent:30mm}
+.leave-balance{white-space:nowrap;font-size:calc(14pt*var(--k))}
+.ft{position:absolute;bottom:10mm;left:0;right:0;text-align:center;font-size:calc(14pt*var(--k))}
+.tb{border-collapse:collapse;width:190mm;margin:0 -10mm;table-layout:fixed}
+.tb td,.tb th{border:.75pt solid #000;padding:0 1.9mm;vertical-align:top;font-weight:400;text-align:center}
+.tb th.v{vertical-align:middle}
+.tb .l{height:var(--lh);white-space:pre;overflow:visible}
+.tb .l.L{text-align:left}.tb .l.R{text-align:right}.tb .l.s{font-size:calc(14pt*var(--k))}
+@page{size:A4;margin:0}
 @media print{
-  @page{size:A4 landscape;margin:10mm}
-  :root:root:root{--bg:#fff;--card:#fff;--tx:#000;--mut:#555;--bd:#ccc;--acc:#3e63dd;color-scheme:light}
-  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  body{background:#fff}
-  header>div:last-child,#loading,#mgcard,#formcard,#filter,details,.x{display:none!important}
-  .po{display:block}
-  .scroll{overflow:visible}
-  table{min-width:0}
-  .card,tr{break-inside:avoid}
-}
-/* ===== มือถือ ===== */
-@media (max-width:700px){
-  .wrap{padding:50px 10px 32px}
-  h1{font-size:19px}
-  header{gap:8px}
-  header>div:last-child{width:100%}
-  header select{width:auto!important;flex:1 1 140px;min-width:0}
-  header button{flex:1 1 auto}
-  header #person{flex:0 1 auto}
-  button{min-height:40px}
-  .card{padding:12px}
-  .g3{grid-template-columns:repeat(2,1fr)}
-  .g2{grid-template-columns:1fr}
-  .big{font-size:26px}
-  table{font-size:13px}
-  th,td{padding:8px 5px}
-  #team table{min-width:560px}
-  #team th:nth-child(1),#team-body td:nth-child(1){position:sticky;left:0;z-index:1;width:44px;min-width:44px;background:var(--card)}
-  #team th:nth-child(2),#team-body td:nth-child(2){position:sticky;left:44px;z-index:1;background:var(--card);box-shadow:1px 0 0 var(--bd)}
-  body.ro #team-body td{touch-action:auto!important}
+body{background:#fff}.ui{display:none!important}.app{display:block;padding:0;max-width:none}
+.pv{zoom:1!important;transform:none!important}.wrap{overflow:visible}
+.sheet{margin:0;box-shadow:none}
+.sheet+.sheet{page-break-before:always;break-before:page}
 }
 </style>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js"></script>
 </head>
 <body>
-<div class="wrap">
-<header>
-  <div><h1>🗓️ บัญชีบันทึกการลากำลังพล ศฝ.นศท.มทบ.21</h1><div class="sub" id="fyr"></div></div>
-  <div style="display:flex;gap:8px;flex-wrap:wrap"><select id="person" aria-label="กำลังพล" style="width:auto;max-width:100%"></select><select id="year" aria-label="ปีงบประมาณ" style="width:170px"></select><button id="xl">📊 ส่งออก Excel</button><button id="pdf">📄 ส่งออก PDF</button><button id="login">🔒 เข้าสู่โหมดแก้ไข</button></div>
-</header>
-<div class="sub" id="loading" style="margin-bottom:8px">กำลังโหลดข้อมูล…</div><div class="sub po" id="pline" style="margin-bottom:8px"></div>
-
-<div class="grid g3" id="cards"></div>
-
-<div class="card" id="team" style="margin-top:12px"><h2>ภาพรวมรายบุคคล <span class="sub">(คลิกที่ชื่อเพื่อดูรายละเอียด)</span></h2><div class="scroll"><table><thead><tr><th>ลำดับ</th><th>ชื่อ</th><th>ลาป่วย (วัน)</th><th>ลาคลอดบุตร (วัน)</th><th>ลาไปช่วยภริยาคลอดบุตร (วัน)</th><th>ลากิจ (วัน)</th><th>ลาพักผ่อนประจำปี (วัน)</th></tr></thead><tbody id="team-body"></tbody></table></div></div>
-<div class="card" id="mgcard" style="margin-top:12px"><h2>จัดการรายชื่อ</h2><div class="form"><div><label>ชื่อกำลังพลใหม่</label><input id="pname" placeholder="เช่น พ.อ. คนดี ใจดี"></div><div class="chk" style="padding-bottom:10px"><input type="checkbox" id="pdetail"><span>ช่วยราชการ</span></div><div style="display:flex;gap:8px"><button class="p" id="padd">เพิ่มคน</button><button id="pdel">ลบคนที่เลือก</button></div></div><div class="chk" id="psel-box" style="margin-top:10px"><input type="checkbox" id="psel"><span>คนที่เลือก: ช่วยราชการ</span></div><div class="sub" style="margin-top:6px"><div class="form" id="pren-box" style="margin-top:10px"><div><label>แก้ไขชื่อคนที่เลือก</label><input id="prename"></div><div><button class="p" id="pren">บันทึกชื่อใหม่</button></div></div>การลบจะลบประวัติการลาของคนนั้นทั้งหมดด้วย · ในโหมดแก้ไข กดเมาส์ซ้ายค้างที่ชื่อในตารางแล้วลากขึ้นลงเพื่อเรียงลำดับได้</div></div>
-<div class="grid g2">
-  <div class="card" id="formcard">
-    <h2>บันทึกการลาใหม่</h2>
-    <div class="form">
-      <div><label>ผู้ลา</label><select id="who"></select></div>
-      <div><label>ประเภท</label><select id="type"></select></div>
-      <div><label>วันที่เริ่ม</label><input type="date" id="start"></div>
-      <div><label>ถึงวันที่</label><input type="date" id="end"></div>
-      <div class="chk"><input type="checkbox" id="we" checked><span>ไม่นับเสาร์–อาทิตย์</span></div>
-      <div class="chk"><input type="checkbox" id="half"><span>ลาครึ่งวัน (วันเดียว)</span></div>
-      <div style="grid-column:1/-1"><label>เหตุผล / หมายเหตุ</label><input id="reason" placeholder="เช่น ไข้หวัด, ธุระที่ธนาคาร, เที่ยวทะเล"></div>
-            <div style="grid-column:1/-1"><label>แนบหลักฐานการลา (PDF, JPG, PNG, BMP ไม่เกิน 5 MB) · ไม่บังคับ</label><input type="file" id="evidence" accept=".pdf,.jpg,.jpeg,.png,.bmp"></div>
-      <div style="grid-column:1/-1;display:flex;gap:10px;align-items:center">
-        <button class="p" id="add">บันทึก</button><span class="sub" id="preview"></span></div>
-    </div>
-    <details><summary>ตั้งค่าโควตาวันลาต่อปี</summary>
-      <div class="form" id="qbox" style="margin-top:10px"></div></details>
-  </div>
-  <div class="card">
-    <h2>สถิติการลารายเดือน</h2>
-    <div id="chart"></div>
-    <div class="leg" id="leg"></div>
-  </div>
-</div>
-
-<div class="card" style="margin-top:12px">
-  <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px">
-    <h2 style="margin:0">ประวัติการลา</h2>
-    <div style="width:200px"><select id="filter"></select></div>
-  </div>
-  <div class="scroll"><table><thead><tr><th>ผู้ลา</th><th>ประเภท</th><th>วันที่</th><th>จำนวนวัน</th><th>เหตุผล</th><th>หลักฐาน</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
-</div>
+<div class="app">
+<div class="panel ui" id="form">
+<h1>ใบลากิจ / ใบลาพักผ่อน / ใบลาป่วย</h1>
+<p class="sub">กรอกข้อมูลทางซ้าย ตัวอย่างหน้ากระดาษ A4 อัปเดตทันที</p>
+<fieldset style="border-top:0;margin-top:0;padding-top:0"><legend>เลือกประเภทใบลา</legend><div class="seg"><button type="button" data-t="kit">ใบลากิจ</button><button type="button" data-t="rest">ใบลาพักผ่อนประจำปี</button><button type="button" data-t="sick">ใบลาป่วย</button></div></fieldset>
+<div id="fields"></div>
+<fieldset><legend>เลือกหน้าที่จะพิมพ์</legend>
+<label class="chk"><input type="checkbox" data-pg="p3" checked> หน้า 2 ตารางนำเสนอ (ด้านหลัง)</label>
+</fieldset>
+<button id="pdf" type="button">พิมพ์ / ส่งออกเป็น PDF</button>
+<p class="hint" id="fw" hidden style="color:#b3261e">ไม่พบฟอนต์ TH SarabunIT๙ ในเครื่องนี้ ระบบจึงแสดงด้วยฟอนต์ Sarabun ขนาดย่อลงแทน ให้ติดตั้งฟอนต์ TH SarabunIT๙ แล้วรีเฟรชหน้าก่อนพิมพ์จริง</p>
+<p class="hint">ในหน้าต่างพิมพ์ให้เลือกปลายทางเป็น “บันทึกเป็น PDF” ขนาด A4 และปิดส่วนหัว/ท้ายกระดาษ ถ้าปุ่มไม่ทำงาน ให้เปิดลิงก์ของหน้านี้ในแท็บใหม่แล้วกดอีกครั้ง</p>
+<p class="sub">หากไม่กรอกข้อมูล จะเป็นการออกใบลาสำหรับลงนามด้วยปากกา ตามปกติ</p>
 <p class="sub">ส.อ. ภูริณัฐ  มีทิพย์ ฝ่ายธุรการและกำลังพล ศฝ.นศท.มทบ.21 ผู้พัฒนา</p>
 </div>
-
+<div class="wrap"><div class="pv" id="pv">
+<section class="sheet" id="p1"></section>
+<section class="sheet" id="p2"></section>
+<section class="sheet" id="p4"></section>
+<section class="sheet" id="p3"></section>
+</div></div>
+</div>
 <script>
-window.addEventListener("error",function(e){
-  var l=document.getElementById("loading");
-  if(l)l.textContent="⚠️ เกิดข้อผิดพลาด: "+e.message+" (บรรทัด "+e.lineno+")";
+const M=['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
+const now=new Date(),BE=now.getFullYear()+543;
+const S={d_d:now.getDate(),d_m:now.getMonth()+1,d_y:BE,abroad:false,type:'kit'};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const G=[
+['ข้อมูลผู้ลา (หน้า 1 ด้านหน้า)',[['date','d','วันที่ เดือน พ.ศ. ที่นำเรียน'],['text','name','ยศ ชื่อ สกุล'],['text','pos','ตำแหน่ง'],['text','sig','ชื่อ สกุล ใต้ลายเซ็น (ถ้าเว้นว่างจะใช้ชื่อด้านบน)']]],
+['รายละเอียดการลา',[['text','reason','ขออนุญาตลาหยุดราชการเพื่อ (ใบลากิจ)'],['text','days','มีกำหนดลา (วัน)'],['date','f','ตั้งแต่วันที่ เดือน พ.ศ.'],['date','t','จนถึงวันที่ เดือน พ.ศ.'],['text','h','ในระหว่างลาป่วยนี้ได้รักษาตัวอยู่ที่ (ใส่บ้านเลขที่และซอย)'],['text','rd','ถนน'],['text','sd','ตำบล'],['text','am','อำเภอ'],['text','place','ในระหว่างนี้จะไปที่ (สถานที่)'],['text','prov','จังหวัด'],['date','g','ไปในวันที่ เดือน พ.ศ.'],['date','b','และจะกลับในวันที่ เดือน พ.ศ.']]],['ตารางนำเสนอ (หน้า 2 ด้านหลัง) – ผู้นำเสนอคนที่ 1 / หัวหน้าสายงาน *หากไม่มี ไม่ต้องใส่*',[['text','p1_r','ยศ'],['text','p1_n','ชื่อ สกุล (ระบบใส่วงเล็บให้)'],['area','p1_p','ตำแหน่ง (ขึ้นบรรทัดใหม่ได้ไม่เกิน 3 บรรทัด)']]]];
+function dateSel(p,l){
+ const d='<option value="">วัน</option>'+Array.from({length:31},(_,i)=>`<option value="${i+1}">${i+1}</option>`).join('');
+ const m='<option value="">เดือน</option>'+M.map((x,i)=>`<option value="${i+1}">${x}</option>`).join('');
+ const y='<option value="">พ.ศ.</option>'+Array.from({length:6},(_,i)=>BE-1+i).map(v=>`<option value="${v}">${v}</option>`).join('');
+ return `<label>${l}</label><div class="dt"><select data-k="${p}_d">${d}</select><select data-k="${p}_m">${m}</select><select data-k="${p}_y">${y}</select></div>`;
+}
+document.getElementById('fields').innerHTML=G.map(([t,fs])=>`<fieldset><legend>${t}</legend>`+(t.startsWith('ผู้นำเสนอ')?'<details><summary>แสดง/ซ่อนช่องกรอก ผู้นำเสนอ 4 คน</summary>':'')+fs.map(([ty,k,l])=>
+ ty=='date'?dateSel(k,l):ty=='chk'?`<label class="chk"><input type="checkbox" data-k="${k}"> ${l}</label>`:
+ ty=='pair'?`<label>${l}</label><div class="row2"><input type="text" data-k="${k}_n" placeholder="จำนวนครั้ง"><input type="text" data-k="${k}_d" placeholder="รวมกี่วัน"></div>`:
+ ty=='area'?`<label>${l}</label><textarea rows="3" data-k="${k}"></textarea>`:
+ `<label>${l}</label><input type="text" data-k="${k}">`).join('')+(t.startsWith('ผู้นำเสนอ')?'</details>':'')+'</fieldset>').join('');
+const fv=(e)=>{const k=e.dataset.k;S[k]=e.type=='checkbox'?e.checked:e.value;};
+document.querySelectorAll('[data-k]').forEach(e=>{
+ if(e.type!='checkbox'&&S[e.dataset.k]!=null)e.value=S[e.dataset.k];
+ e.addEventListener('input',()=>{fv(e);render()});e.addEventListener('change',()=>{fv(e);render()});
 });
-
-const T={
-  sick:{n:"ลาป่วย",c:"var(--sick)"},
-  maternity:{n:"ลาคลอดบุตร",c:"var(--mat)"},
-  paternity:{n:"ลาไปช่วยภริยาคลอดบุตร",c:"var(--pat)"},
-  personal:{n:"ลากิจ",c:"var(--pers)"},
-  vacation:{n:"ลาพักผ่อนประจำปี",c:"var(--vac)"}
-};
-const K=Object.keys(T);
-const MONTHS=["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."];
-const DQ={sick:30,maternity:90,paternity:15,personal:45,vacation:10};
-let S={people:[],records:[],cur:"all"};
-const $=id=>document.getElementById(id);
-
-// ---------- ส่งออก Excel / PDF ----------
-const HEX={sick:"#e5484d",maternity:"#d6409f",paternity:"#8e4ec6",personal:"#f5a524",vacation:"#12a594"};
-const FONT='"Noto Sans Thai","Sarabun",sans-serif';
-
-// วาดกราฟแท่งซ้อนเป็นรูป PNG
-function chartPng(m,title){
-  const W=1000,H=540,L=56,R=20,Tp=56,B=84;
-  const c=document.createElement("canvas");c.width=W;c.height=H;
-  const g=c.getContext("2d");
-  g.fillStyle="#fff";g.fillRect(0,0,W,H);
-  const sum=o=>K.reduce((a,k)=>a+o[k],0);
-  const mx=Math.max(4,...m.map(sum));
-  const step=mx<=10?2:mx<=25?5:mx<=60?10:20;
-  const top=Math.ceil(mx/step)*step,pw=W-L-R,ph=H-Tp-B,base=Tp+ph;
-  g.fillStyle="#1d2330";g.font="bold 20px "+FONT;g.textAlign="left";g.fillText(title,L,32);
-  g.font="14px "+FONT;g.strokeStyle="#e3e6ec";g.lineWidth=1;
-  for(let v=0;v<=top;v+=step){
-    const y=base-v/top*ph;
-    g.beginPath();g.moveTo(L,y);g.lineTo(W-R,y);g.stroke();
-    g.fillStyle="#555";g.textAlign="right";g.fillText(String(v),L-8,y+5);
-  }
-  const slot=pw/12,bw=slot*.6;
-  m.forEach((o,i)=>{
-    const x=L+i*slot+(slot-bw)/2;let y=base;
-    K.forEach(k=>{if(o[k]){const h=o[k]/top*ph;y-=h;g.fillStyle=HEX[k];g.fillRect(x,y,bw,h)}});
-    g.textAlign="center";
-    const t=sum(o);
-    if(t){g.fillStyle="#1d2330";g.font="bold 14px "+FONT;g.fillText(String(num(t)),x+bw/2,y-6)}
-    g.fillStyle="#555";g.font="14px "+FONT;g.fillText(MONTHS[(i+9)%12],x+bw/2,base+22);
-  });
-  // คำอธิบายสี
-  g.font="14px "+FONT;g.textAlign="left";
-  const items=K.map(k=>({k,w:g.measureText(T[k].n).width+36}));
-  const tw=items.reduce((a,i)=>a+i.w,0);
-  let lx=Math.max(8,(W-tw)/2);const ly=H-22;
-  items.forEach(i=>{
-    g.fillStyle=HEX[i.k];g.fillRect(lx,ly-11,14,14);
-    g.fillStyle="#1d2330";g.fillText(T[i.k].n,lx+20,ly+1);
-    lx+=i.w;
-  });
-  return c.toDataURL("image/png");
-}
-
-async function exportExcel(){
-  if(typeof ExcelJS==="undefined"){alert("โหลดไลบรารี Excel ไม่สำเร็จ กรุณารีเฟรชหน้าแล้วลองใหม่");return}
-  try{
-    try{await document.fonts.load('14px "Noto Sans Thai"')}catch(e){}
-    const recs=S.records.filter(r=>fy(r.start)===year);
-    const okUrl=u=>/^https:\/\/(drive|docs)\.google\.com\//.test(u||"");
-    const wb=new ExcelJS.Workbook();
-    const style=ws=>{
-      const h=ws.getRow(1);
-      h.font={bold:true};
-      h.fill={type:"pattern",pattern:"solid",fgColor:{argb:"FFE9EDFB"}};
-      ws.views=[{state:"frozen",ySplit:1}];
-      for(let i=1;i<=ws.columnCount;i++){
-        const col=ws.getColumn(i);let w=8;
-        col.eachCell(c=>{const v=c.value,l=String(v&&v.text!==undefined?v.text:(v??"")).length+2;if(l>w)w=l});
-        col.width=Math.min(45,w);
-      }
-    };
-
-    // ชีต 1: สรุปรายบุคคล
-    const ws1=wb.addWorksheet("สรุปรายบุคคล");
-    ws1.addRow(["ชื่อ","สถานะ",...K.map(k=>T[k].n+" (วัน)")]);
-    const tot=zero();
-    S.people.forEach(p=>{
-      const u=zero();recs.forEach(r=>{if(r.pid===p.id)u[r.type]+=r.days});
-      K.forEach(k=>tot[k]+=u[k]);
-      ws1.addRow([p.name,p.aid?"ช่วยราชการ":"ปกติ",...K.map(k=>u[k])]);
-    });
-    ws1.addRow(["รวม","",...K.map(k=>tot[k])]).font={bold:true};
-    style(ws1);
-
-    // ชีต 2: สถิติรายเดือน + กราฟแท่ง
-    const m=Array.from({length:12},zero);
-    recs.forEach(r=>{m[(pd(r.start).getMonth()+3)%12][r.type]+=r.days});
-    const ws2=wb.addWorksheet("สถิติรายเดือน");
-    ws2.addRow(["เดือน",...K.map(k=>T[k].n+" (วัน)"),"รวม (วัน)"]);
-    const gt=zero();let gsum=0;
-    m.forEach((o,i)=>{
-      const cy=(i<3?year-1:year)+543;
-      const t=K.reduce((a,k)=>a+o[k],0);
-      K.forEach(k=>gt[k]+=o[k]);gsum+=t;
-      ws2.addRow([MONTHS[(i+9)%12]+" "+cy,...K.map(k=>o[k]),t]);
-    });
-    ws2.addRow(["รวม",...K.map(k=>gt[k]),gsum]).font={bold:true};
-    style(ws2);
-    const img=wb.addImage({base64:chartPng(m,"สถิติการลารายเดือน ปีงบประมาณ "+(year+543)+" (ทุกนาย)"),extension:"png"});
-    ws2.addImage(img,{tl:{col:0,row:15},ext:{width:900,height:486}});
-
-    // ชีต 3: ประวัติการลา
-    const ws3=wb.addWorksheet("ประวัติการลา");
-    ws3.addRow(["ผู้ลา","ประเภท","วันที่เริ่ม","ถึงวันที่","จำนวนวัน","เหตุผล","หลักฐาน"]);
-    recs.slice().sort((a,b)=>b.start.localeCompare(a.start)).forEach(r=>{
-      const row=ws3.addRow([nm(r.pid),T[r.type].n,fmt(r.start),fmt(r.end),r.days,r.reason||"",""]);
-      if(r.evidence&&okUrl(r.evidence.url)){
-        const c=row.getCell(7);
-        c.value={text:"ดูหลักฐาน",hyperlink:r.evidence.url};
-        c.font={color:{argb:"FF0563C1"},underline:true};
-      }
-    });
-    style(ws3);
-
-    // ดาวน์โหลดไฟล์
-    const buf=await wb.xlsx.writeBuffer();
-    const blob=new Blob([buf],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"});
-    const a=document.createElement("a");
-    a.href=URL.createObjectURL(blob);
-    a.download="บัญชีบันทึกการลาปีงบประมาณ "+(year+543)+".xlsx";
-    document.body.appendChild(a);a.click();a.remove();
-    setTimeout(()=>URL.revokeObjectURL(a.href),2000);
-  }catch(e){alert("ส่งออกไม่สำเร็จ: "+e.message)}
-}
-function exportPdf(){
-  const P=S.people.find(p=>p.id===S.cur);
-  $("pline").textContent="รายงานของ: "+(P?P.name:"ทุกนาย")+" · พิมพ์เมื่อ "+fmt(iso(new Date()));
-  window.print();
-}
-$("xl").onclick=exportExcel;
-$("pdf").onclick=exportPdf;
-
-// ---------- สิทธิ์และการบันทึก (ฝั่งเซิร์ฟเวอร์) ----------
-let CAN_EDIT=false, PASS="", LOADED=false;
-function normalize(){
-  delete S.quota;
-  S.people=S.people.filter(p=>!(p.name==="ฉัน"&&!S.records.some(r=>r.pid===p.id)));
-  S.people.forEach(p=>{p.quota=Object.assign({},DQ,p.quota)});
-  S.records=S.records.filter(r=>S.people.some(p=>p.id===r.pid)&&T[r.type]);
-  if(S.cur!=="all"&&!S.people.some(p=>p.id===S.cur))S.cur="all";
-}
-const save=()=>{
-  if(!CAN_EDIT||!LOADED)return;          // โหมดดู หรือยังโหลดข้อมูลไม่เสร็จ ห้ามบันทึก
-  const {cur,...d}=S;                    // ไม่เก็บ "คนที่เลือกอยู่" ลงเซิร์ฟเวอร์
-  google.script.run.withFailureHandler(e=>alert(e.message)).saveData(JSON.stringify(d),PASS);
-};
-function setRO(){
-  document.body.classList.toggle("ro",!CAN_EDIT);
-  $("login").textContent=CAN_EDIT?"🔓 ออกจากโหมดแก้ไข":"🔒 เข้าสู่โหมดแก้ไข";
-}
-
-// ---------- ฟังก์ชันช่วย ----------
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const pd=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
-const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
-const fmt=s=>{const d=pd(s);return d.getDate()+" "+MONTHS[d.getMonth()]+" "+(d.getFullYear()+543)};
-const num=n=>Number.isInteger(n)?n:n.toFixed(1);
-const fy=s=>{const d=pd(s);return d.getFullYear()+(d.getMonth()>=9?1:0)};
-const zero=()=>Object.fromEntries(K.map(k=>[k,0]));
-let year=fy(iso(new Date()));
-
-// build type-dependent controls
-$("type").innerHTML=K.map(k=>`<option value="${k}">${T[k].n}</option>`).join("");
-$("filter").innerHTML='<option value="all">ทุกประเภท</option>'+K.map(k=>`<option value="${k}">${T[k].n}</option>`).join("");
-$("leg").innerHTML=K.map(k=>`<span><i class="dot" style="background:${T[k].c}"></i>${T[k].n}</span>`).join("");
-$("qbox").innerHTML=K.map(k=>`<div><label>${T[k].n} (วัน)</label><input type="number" min="0" step="0.5" id="q-${k}"></div>`).join("");
-
-function calc(){
-  const s=$("start").value,e=$("end").value;if(!s||!e)return 0;
-  const a=pd(s),b=pd(e);if(b<a)return 0;
-  if($("half").checked&&s===e)return .5;
-  let n=0;for(let d=new Date(a);d<=b;d.setDate(d.getDate()+1)){const w=d.getDay();if(!($("we").checked&&(w===0||w===6)))n++}
-  return n;
-}
-function prev(){const n=calc();$("preview").textContent=n?"จำนวน "+num(n)+" วัน":($("start").value&&$("end").value?"ไม่มีวันลาในช่วงนี้":"")}
-const nm=id=>(S.people.find(p=>p.id===id)||{name:"?"}).name;
-function renderPeople(){
-  const opts=S.people.map(p=>`<option value="${p.id}">${esc(p.name)}${p.aid?" · ช่วยราชการ":""}</option>`).join("");
-  $("person").innerHTML='<option value="all">👥 ทุกนาย</option>'+opts;$("person").value=S.cur;
-  const w=$("who").value;$("who").innerHTML=opts;
-  if(S.people.length)$("who").value=S.cur!=="all"?S.cur:(S.people.some(p=>p.id===w)?w:S.people[0].id);
-  $("team").style.display=S.cur==="all"?"":"none";$("cards").style.display=S.cur==="all"?"none":"";
-  document.querySelector("details").style.display=S.cur==="all"?"none":"";
-  $("pdel").disabled=S.cur==="all";
-  const sp=S.people.find(p=>p.id===S.cur);$("psel-box").style.display=sp?"":"none";$("psel").checked=!!(sp&&sp.aid);$("pren-box").style.display=sp?"":"none";if(sp&&document.activeElement!==$("prename"))$("prename").value=sp.name;
-}
-function teamRender(){if(!S.people.length){$("team-body").innerHTML='<tr><td colspan="7" class="empty">ยังไม่มีรายชื่อ</td></tr>';return}
-  $("team-body").innerHTML=S.people.map((p,i)=>{const u=zero();S.records.forEach(r=>{if(r.pid===p.id&&fy(r.start)===year)u[r.type]+=r.days});
-    const nmCell=`<td style="touch-action:none">${i+1}</td><td style="touch-action:none"><b>${esc(p.name)}</b></td>`;
-    return `<tr data-p="${p.id}" style="cursor:grab">`+nmCell+(p.aid?`<td class="aid" colspan="${K.length}">ช่วยราชการ</td>`:K.map(k=>`<td>${num(u[k])}</td>`).join(""))+"</tr>"}).join("");
-}
-function yrs(){const set=new Set([fy(iso(new Date())),year]);S.records.forEach(r=>set.add(fy(r.start)));return[...set].sort((a,b)=>b-a)}
-
+document.querySelectorAll('[data-pg]').forEach(e=>e.addEventListener('change',()=>{document.getElementById(e.dataset.pg).classList.toggle('off',!e.checked);dots()}));
+const f=(v,w)=>v?`<span class="f">&nbsp;${esc(v)}&nbsp;</span>`:`<span class="f e" style="min-width:${w}mm"></span>`;
+const dt=(p,lb)=>`${lb}${f(S[p+'_d'],12)} เดือน${f(M[S[p+'_m']-1],26)} พ.ศ.${f(S[p+'_y'],16)}`;
+const GR='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAAB5CAYAAADPqoQRAAAAAXNSR0ICQMB9xQAAAAlwSFlzAAAOxAAADsQBlSsOGwAAABl0RVh0U29mdHdhcmUATWljcm9zb2Z0IE9mZmljZX/tNXEAACncSURBVHja7d0J2G1T/QdwIUTGjGXIEDIWmpAp8zwkM42GIqkMUdJgCGVWhDJmLJR5TqjILBJCCWWWWfa/z3qe732Wc8873Pvu995z/971POfe95yzz95r/Ybv7/v7rbXXnqgZaT3TvvOd70w00YgYJkCFXHLJJc1f/vKXEYmNRTv66KObyy67rB2FPPTQQ80mm2zSTDfddM1dd901It2xaN/73veaif4n5j322KN59tlnx14hl19+efP+97+/nOznP//5iGSH0DbYYINmttlmaz70oQ8111133Zgr5IwzzmjmnXfe5tRTT22WXnrp5sUXXxyR6hDaFVdc0Wy55ZbNRRdd1Mwxxxx9ok1XhTz11FPN3HPP3Vx99dXNz372s2bnnXcekWgL7WMf+1jz/PPPNz/84Q+b1VZbbfAKOeaYY5o111yz/L3WWms1F1544Yg0W2if/vSnmxNPPLF5+eWXm/nmm6+rl3RVyDbbbNOcddZZ5e9VV121ufLKK0ek2ULbbbfdmr322qv8/alPfarZe++9B1bIa6+91qy88srN448/Xt6vvvrqJbj3cvvXv/7V/PjHP27eeOONnlfI/wRe/v7pT3/aLLHEEqP1eTSF+NHb3/725j//+c8ohVx11VU9PdBf/epXzTve8Y4CBb3cPv7xjzff/va3y9+HHXZYYa+//OUv+1bIc88918wyyyzlwKOOOmrUSQ4++OCeHui3vvWt0uc777yzp/u55JJLNuedd17z0ksvNbPPPnvpM4PvUyH/+Mc/ykFesstzzjmn2W677Zp11123pwe62WabNVNOOWVzwgkn9GwfpQ1LLbVUCeqHH354s99++xU5U0zQaDSFcKNFF120+ehHP1piyfLLL1+ydCca03bDDTcU+FtppZUKUzv00EObBx54oPWBOueHP/zh5vTTT2/WX3/91s9/6aWXNl//+teLdZON13rrrdecdNJJY3QepZMPfOADzZe//OXma1/7WnPLLbcU75Ao/u53v+uuEMIT+cEUb9lpp51KZ5zoscceG9SFH3300WaHHXZoFlpooVHeVr/e8573lGu88MILrQhMArvhhhsWC1xsscVGkZGhNIFWQswgu43Bi0yQn8GWk7773e+W3MPrT3/6U5GBRHGdddZpfvSjH3VXCM1L61Gy0047rbnmmmtK/YV1SGb6av/973/L//fff39JKKeddtpmmWWWKYE2AzC4z372s6Vj2IWOtNE23njjMjAercyjCDrU9uCDD5Y+84avfOUrzU9+8pMik4xliimmKEYAKo3lvvvuK7+7/vrrS3zo1hZYYIGCEmT86quvFhQ688wzC+v6xje+0V0hYoWTnn322cXCn3zyyWbbbbdtDjnkkAIL3ZrvnPwXv/hFKQnoMKW87W1vK39vtdVWzbXXXluwU37Dqj74wQ8W5bTRKFoSKwOefPLJi/CG2pCbPffcsyjhIx/5SIEWybJxgBzjWmSRRcq1jXnWWWctFu9zRtzZ7rjjjhLjLr744ubzn/98OYbRUgz4cp2uCoHBMFOHpp566hIDJIYyde+7lZB33333UZZDIDoJFxdffPGSUKpu8gYK5R133313gbWhtldeeaW5/fbbS3xL4sorV1xxxVLyaauRxcknn1z6T/GgFv67rusphxg7gU822WRdFaKwuPXWWxfmyuN4MsUYw4477liU3FUhrFdgd+AnP/nJAgf77rtvs/3225eT8hqtLjQqlukU19MxLrnssss2f//738v3LOhLX/pS68EWPMYQAhlhLozIGLzabOSg0KqZlqD8d73rXeWzv/3tb4UAUWAaxTFwfZJcr7322gUOF1544RIawOwuu+zypnDwJoWotdCWoCbZYhVPPPFE0agTsoBPfOIThTWlYTkgSPvMZz5TaJwLaZtvvnl5td0MBr5LYFWkt9hiizJ4Hs5o3v3ud5cAP1giMiYNvIgdmnHyFCxJUlpb+r///e/SD330GyThq1/9akmyxWTerVHicccd110hCV5KEVwL/FxwwQXND37wg2b//fcfhZMuFOsDF1/4whfK3xiHGKTh2ur/w9FOOeWUZp555in4Ll8ClfrFMwllueWWK8YUz2mzQYcZZpihxIMI/vXXXy/BXKzBTrU///nPpU8m9hjtCius0Dz88MOFZUET+Z0YwoB50WgKwZQE9ammmqpoXtClOZbIDQ2QsN/73vcWTxELNEEJe6ibDs4///zFKtps6CKr33TTTQtWC7wslJeARhVUFnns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';
+const ln=(n=1)=>'<div class="ln"></div>'.repeat(n);
+const sigBlock=()=>`<div class="sg"><span class="kr">ควรมิควรแล้วแต่จะกรุณา</span><span>(ลงชื่อ)</span><span class="fl"></span>${(S.sig||S.name||'').trim()?`<span class="nm">( ${esc((S.sig||S.name).trim())} )</span>`:'<span class="nm">&nbsp;</span>'}</div>`;
+const head=(box,t,gw,gh)=>`<div class="hb">${box}</div>${ln(2)}<div class="gr"><img src="${GR}" style="width:${gw}mm;height:${gh}mm" alt=""></div>${ln()}<div class="ttl">${t}</div>
+<div class="r">เขียนที่ บก.ศฝ.นศท.มทบ.๒๑</div><div class="r">${dt('d','วันที่ ')}</div>${ln()}`;
+const body=(sub,mid)=>`<div>เรื่อง&nbsp;&nbsp;&nbsp;&nbsp;${sub}</div><div>เรียน&nbsp;&nbsp;&nbsp;&nbsp;ผบ.ศฝ.นศท.มทบ.๒๑</div>${ln()}
+<div class="one"><span>ด้วยกระผม/ดิฉัน</span><span class="fl" style="flex:1.1">&nbsp;${esc(S.name)}&nbsp;</span><span>ตำแหน่ง</span><span class="fl" style="flex:1">&nbsp;${esc(S.pos)}&nbsp;</span></div>${mid}`;
+const span=()=>`${dt('f','ตั้งแต่วันที่ ')} ${dt('t','จนถึงวันที่ ')} ในระหว่างลานี้ กระผม/ดิฉัน จะไปที่ ${f(S.place,60)} จังหวัด ${f(S.prov,40)} ${dt('g','ในวันที่ ')} และจะกลับ${dt('b','ในวันที่ ')}`;
+const sub=(t,c='')=>t;
+// ผู้นำเสนอคนที่ 2-4 ถูกกำหนดตายตัว ผู้สร้างแก้ไขได้ที่นี่เท่านั้น (ผู้ใช้ทั่วไปไม่มีช่องกรอก)
+const FIXED=[
+ {r:'พ.ต.',n:'เฉลิมพร  เทียมทอง',p:['อจ.วิชาทหารราบฯ','รักษาราชการแทน','น.ฝธก.กพ.ศฝ.นศท.มทบ.๒๑']},
+ {r:'พ.ท.',n:'ชูศักดิ์  อินทะโส',p:['ผบ.หน่วยฝึกฯ ปฏิบัติหน้าที่','รอง ผบ.ศฝ.นศท.มทบ.๒๑']},
+ {r:'พ.อ.',n:'อภิวัฒน์  แสงสูง',p:['ผบ.ศฝ.นศท.มทบ.๒๑']}];
+const lb=t=>`<span>${t}</span>`;
+const fl=(v,g)=>`<span class="fl" style="flex:${g}">&nbsp;${esc(v)}&nbsp;</span>`;
+const dtf=(p,t)=>lb(t)+fl(S[p+'_d'],.7)+lb('เดือน')+fl(M[S[p+'_m']-1],1.6)+lb('พ.ศ.')+fl(S[p+'_y'],1.1);
+const row=(h,c='')=>`<div class="one ${c}">${h}</div>`;
+const dates=()=>row(lb('มีกำหนด')+fl(S.days,.8)+lb('วัน&nbsp;')+dtf('f','ตั้งแต่วันที่')+dtf('t','จนถึงวันที่'),'n')+row(lb('ในระหว่างลานี้ กระผม/ดิฉัน จะไปที่')+fl(S.place,2)+lb('จังหวัด')+fl(S.prov,1.3),'n')+row(dtf('g','ในวันที่')+dtf('b','และจะกลับในวันที่'),'n');
+const FT='<div class="ft">(พิมพ์ตามระเบียบ ทบ. ว่าด้วยการลา พ.ศ. 2556)</div>';
+const kr=`<div style="text-align:center;margin-top:${'6pt'}"></div>`;
+const cell=(n,m)=>{let o=[];for(let i=0;i<n;i++)o.push('');for(const k in m)o[k]=m[k];return o.map(x=>{x=Array.isArray(x)?x:[x,''];return `<div class="l ${x[1]}">${esc(x[0])||' '}</div>`}).join('')};
+function applyType(){const T=S.type;[['p1','kit'],['p2','rest'],['p4','sick']].forEach(([i,t])=>document.getElementById(i).classList.toggle('off',T!=t));document.querySelectorAll('.seg button').forEach(b=>{const on=b.dataset.t==T;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+ const FOR={reason:'kit',place:'kit rest',g:'kit rest',b:'kit rest',h:'sick',rd:'sick',sd:'sick',am:'sick'};
+ for(const k in FOR){const el=document.querySelector('[data-k="'+k+'"],[data-k="'+k+'_d"]');if(!el)continue;const c=el.closest('.dt')||el;c.style.display=c.previousElementSibling.style.display=FOR[k].split(' ').includes(T)?'':'none'}}
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{S.type=b.dataset.t;render()}));
 function render(){
-  renderPeople();$("fyr").textContent="ปีงบประมาณ "+(year+543)+" (1 ต.ค. "+(year-1+543)+" – 30 ก.ย. "+(year+543)+")";$("year").innerHTML=yrs().map(y=>`<option value="${y}"${y===year?" selected":""}>ปีงบประมาณ ${y+543}</option>`).join("");
-  const P=S.people.find(p=>p.id===S.cur),all=!P;
-  const recs=S.records.filter(r=>fy(r.start)===year&&(all||r.pid===S.cur));
-  teamRender();
-  const used=zero();recs.forEach(r=>used[r.type]+=r.days);
-  $("cards").innerHTML=K.map(k=>{
-    const q=all?S.people.reduce((a,p)=>a+(+p.quota[k]||0),0):(+P.quota[k]||0),u=used[k],left=q-u,p=q?Math.min(100,u/q*100):0;
-    return `<div class="card"><div class="lbl"><i class="dot" style="background:${T[k].c}"></i>${T[k].n}</div>
-    <div class="big">${num(left)} <small>วัน คงเหลือ</small></div>
-    <div class="bar"><i style="width:${p}%;background:${left<0?"var(--sick)":T[k].c}"></i></div>
-    <div class="sub">ใช้ไปแล้ว ${num(u)} จากโควตา ${num(q)} วัน${left<0?" · เกินโควตา":""}</div></div>`}).join("");
-  K.forEach(k=>{if(P&&document.activeElement!==$("q-"+k))$("q-"+k).value=P.quota[k]});
-  // chart
-  const m=Array.from({length:12},zero);
-  recs.forEach(r=>m[(pd(r.start).getMonth()+3)%12][r.type]+=r.days);
-  const sum=o=>K.reduce((a,k)=>a+o[k],0);
-  const mx=Math.max(4,...m.map(sum)),H=150,W=600,bw=30;let sv="";
-  m.forEach((o,i)=>{const x=10+i*48;let y=H;
-    K.forEach(k=>{if(o[k]){const h=o[k]/mx*(H-24);y-=h;sv+=`<rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="3" fill="${T[k].c}"/>`}});
-    const tot=sum(o);if(tot)sv+=`<text x="${x+bw/2}" y="${y-4}" text-anchor="middle" font-size="11" fill="var(--tx)">${num(tot)}</text>`;
-    sv+=`<text x="${x+bw/2}" y="${H+16}" text-anchor="middle" font-size="11" fill="var(--mut)">${MONTHS[(i+9)%12]}</text>`});
-  $("chart").innerHTML=`<div class="scroll"><svg viewBox="0 0 ${W} ${H+24}" style="width:100%;min-width:420px"><line x1="0" x2="${W}" y1="${H}" y2="${H}" stroke="var(--bd)"/>${sv}</svg></div>`;
-  // table
-  const f=$("filter").value,list=recs.filter(r=>f==="all"||r.type===f).sort((a,b)=>b.start.localeCompare(a.start));
-  $("rows").innerHTML=list.length?list.map(r=>`<tr><td>${esc(nm(r.pid))}</td><td><span class="tag" style="background:${T[r.type].c}">${T[r.type].n}</span></td>
-   <td>${fmt(r.start)}${r.end!==r.start?" – "+fmt(r.end):""}</td><td>${num(r.days)}</td><td>${esc(r.reason||"-")}</td><td>${evLink(r)}</td>
-   <td><button class="x" data-id="${r.id}" aria-label="ลบ">✕</button></td></tr>`).join(""):`<tr><td colspan="7" class="empty">ยังไม่มีบันทึกการลา</td></tr>`;
+ document.getElementById('p1').innerHTML=head('ทบ. ๑๐๐ - ๐๐๖<br>แบบ ๕','ใบลากิจ',28.8,31.9)+body('ขอลากิจ',
+ `${row(lb('ขออนุญาตลาหยุดราชการเพื่อ')+fl(S.reason,1),'n')}${dates()}
+ <div class="ind">กระผม/ดิฉัน ได้ลาอยู่เดิมแล้วในคราวเดียวกันนี้ ${f(S.prev_n,26)} ครั้ง รวม ${f(S.prev_d,30)} วัน</div>${ln()}
+ ${sigBlock()}<div class="rule"></div>
+ <div class="off2"><div class="ind">ในปีงบประมาณนี้ ${f(S.name,60)} ได้ลากิจ ${f('',20)} ครั้ง</div>
+ <div>รวม ${f('',30)} วัน ทั้งครั้งนี้รวมเป็น ${f('',30)} วัน</div>
+ ${row(lb('ในปีงบประมาณนี้ ผู้นี้เคยลากิจมาแล้ว')+fl('',1)+lb('ครั้ง รวม')+fl('',1)+lb('วัน'),'m')}
+ ${row(lb('การลากิจครั้งนี้อยู่ในอำนาจของ')+'<span class="fl" style="flex:0 0 auto">&nbsp;ผบ.ศฝ.นศท.มทบ.๒๑&nbsp;</span>'+lb('อนุญาตได้ตามข้อบังคับฯ'),'m')}${ln()}
+ <div class="sig">(ลงชื่อ) ${f('',40)} เจ้าหน้าที่ตรวจสอบ<br>ตำแหน่ง ${f('',52)}</div></div>`)+FT;
+ document.getElementById('p2').innerHTML=head('ทบ. ๑๐๐ - ๑๐๖<br>แบบ ๖','ใบลาพักผ่อนประจำปี',28.8,31.9)+body('ขอลาพักผ่อนประจำปี'+(S.abroad?'ไปต่างประเทศ':''),
+ `${row(lb('ขออนุญาตลาหยุดราชการเพื่อพักผ่อนประจำปี'),'n')}${dates()}${ln()}
+ ${sigBlock()}<div class="rule"></div>
+ <div class="off2"><div class="ind">ในปีงบประมาณที่แล้วตั้งแต่ ๑ ต.ค. ${f('',20)} ถึง ๓๐ ก.ย. ${f('',20)}</div>
+ <div>ได้ลาพักผ่อนประจำปีรวม ${f('',20)} วันทำการ เหลือวันพักผ่อนสะสม ${f('',20)} วันทำการ</div>
+ <div class="ind">ในปีงบประมาณนี้ ${f(S.name,60)} </div>
+  <div class="leave-balance">ได้ลาพักผ่อนประจำปีมาแล้ว ${f('',16)} วันทำการ ทั้งครั้งนี้รวมเป็น ${f('',18)} วันทำการ เหลือวันพักผ่อน ${f('',18)} วันทำการ</div>${ln()}
+ <div class="sig">(ลงชื่อ) ${f('',34)} (เจ้าหน้าที่ตรวจสอบ)<br>ตำแหน่ง ${f('',52)}</div></div>`)+FT;
+ document.getElementById('p4').innerHTML=head('ทบ. ๑๐๐ - ๐๐๗<br>แบบ ๓','ใบลาป่วย',28.8,31.9)+body('ขอลาป่วย',
+ `${row(lb('ขอลาป่วยเพื่อรักษาตัว มีกำหนด')+fl(S.days,'0 1 40mm')+lb('วัน'),'n')}
+ ${row(dtf('f','ตั้งแต่วันที่')+dtf('t','จนถึงวันที่'),'n')}
+ ${row(lb('ในระหว่างลาป่วยนี้ได้รักษาตัวอยู่ที่ บ้านเลขที่')+fl(S.h,1)+lb('ถนน')+fl(S.rd,1),'n')}
+ ${row(lb('ตำบล')+fl(S.sd,1)+lb('อำเภอ')+fl(S.am,1)+lb('จังหวัด')+fl(S.prov,1),'n')}
+ ${row(lb('กระผม/ดิฉัน ได้ลาป่วยอยู่เดิมแล้วในคราวเดียวกันนี้')+fl('',1)+lb('ครั้ง รวม')+fl('',1)+lb('วัน'))}${ln()}
+ ${sigBlock()}<div class="rule"></div>
+ <div class="off2">${row(lb('ในปีงบประมาณนี้')+fl(S.name,2)+lb('ได้ลาป่วย')+fl('',.6)+lb('ครั้ง'),'m')}
+ <div>รวม ${f('',30)} วัน ทั้งครั้งนี้รวมเป็น ${f('',30)} วัน</div>
+ ${row(lb('ในปีงบประมาณนี้ ผู้นี้ได้ลาป่วยมาแล้ว')+fl('',1)+lb('ครั้ง รวม')+fl('',1)+lb('วัน'),'m')}
+ ${row(lb('การลาป่วยครั้งนี้อยู่ในอำนาจของ')+'<span class="fl" style="flex:0 0 auto">&nbsp;ผบ.ศฝ.นศท.มทบ.๒๑&nbsp;</span>'+lb('อนุญาตได้ตามข้อบังคับฯ'),'m')}${ln()}
+ <div class="sig">(ลงชื่อ) ${f('',40)}<br>ตำแหน่ง ${f('',52)}</div></div>
+ <div class="one n" style="font-weight:700;padding-top:12pt"><span>หมายเหตุ&nbsp;&nbsp;ในกรณีที่บุคคลอื่นเป็นผู้ยื่นใบลาแทน ใต้ชื่อผู้ขออนุญาตลาให้ลงว่ามีความสัมพันธ์เป็นอะไรกับผู้ป่วยด้วย</span></div>`)+FT;
+ const N=21;
+ const c1=cell(N,{1:'ผบ.ศฝ.นศท.',2:'มทบ.๒๑'});
+ const c2=cell(N,{1:['......../........./.........','s'],18:['- อนุมัติ','R']});
+ const m3={},m4={},put=(at,mx,r,n,p)=>{n=(n||'').trim();m3[at]=[r||'','L'];m3[at+1]=n?'('+n+')':'';p.slice(0,mx).forEach((t,j)=>m4[at+j]=t)};
+ put(1,3,S.p1_r,S.p1_n,String(S.p1_p||'').split('\n'));
+ [[7,3],[13,2],[19,2]].forEach(([at,mx],k)=>put(at,mx,FIXED[k].r,FIXED[k].n,FIXED[k].p));
+ const c3=cell(N,m3),c4=cell(N,m4);
+ document.getElementById('p3').innerHTML=`<div style="text-align:center">- ๒ -</div>
+ <table class="tb"><colgroup><col style="width:25mm"><col style="width:27.4mm"><col style="width:50mm"><col style="width:47.5mm"><col style="width:40.1mm"></colgroup>
+ <tr><th class="v" rowspan="2">นำเสนอ</th><th rowspan="2">วัน เดือน ปี<br>ที่นำเสนอ</th><th colspan="2">ผู้นำเสนอ</th><th class="v" rowspan="2">หมายเหตุ</th></tr>
+ <tr><th>ยศ และ ชื่อ</th><th>ตำแหน่ง</th></tr>
+ <tr style="height:212mm"><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td></td></tr></table>`;
+ applyType();dots();
 }
-
-const EXT_OK=["pdf","jpg","jpeg","png","bmp"],MAX_MB=5;
-const evLink=r=>{
-  const u=r.evidence&&r.evidence.url;
-  const ok=u&&/^https:\/\/(drive|docs)\.google\.com\//.test(u);
-  const btn=`<button class="ev-add" data-ev="${r.id}" title="${ok?"เปลี่ยนไฟล์หลักฐาน":"แนบไฟล์หลักฐาน"}">${ok?"🔄":"➕ แนบไฟล์"}</button>`;
-  if(!ok)return `<span class="ev-none">-</span>${btn}`;
-  return `<a class="ev" href="${esc(u)}" target="_blank" rel="noopener">📎 ดูหลักฐาน</a>${btn}`;
-};
-const readFile=f=>new Promise((res,rej)=>{
-  const r=new FileReader();
-  r.onload=()=>res(r.result.split(",")[1]);
-  r.onerror=()=>rej(new Error("อ่านไฟล์ไม่สำเร็จ"));
-  r.readAsDataURL(f);
-});
-const uploadEv=f=>readFile(f).then(b64=>new Promise((res,rej)=>{
-  google.script.run.withSuccessHandler(res).withFailureHandler(e=>rej(new Error(e.message))).uploadEvidence(b64,f.name,PASS);
-}));
-let saving=false;
-$("add").onclick=async()=>{
-  if(!CAN_EDIT||saving)return;
-  if(!S.people.length){$("preview").textContent="กรุณาเพิ่มรายชื่อกำลังพลก่อน";return}
-  const n=calc();if(!n){$("preview").textContent="กรุณาเลือกวันที่ให้ถูกต้อง";return}
-  const f=$("evidence").files[0];
-  if(f){
-    const ext=f.name.split(".").pop().toLowerCase();
-    if(!EXT_OK.includes(ext)){$("preview").textContent="รองรับเฉพาะไฟล์ PDF, JPG, PNG, BMP";return}
-    if(f.size>MAX_MB*1024*1024){$("preview").textContent="ไฟล์ใหญ่เกิน "+MAX_MB+" MB";return}
-  }
-  saving=true;$("add").disabled=true;
-  try{
-    let ev=null;
-    if(f){$("preview").textContent="กำลังอัปโหลดไฟล์…";ev=await uploadEv(f)}
-    const rec={id:Date.now()+"",pid:$("who").value,type:$("type").value,start:$("start").value,end:$("end").value,days:n,reason:$("reason").value.trim()};
-    if(ev)rec.evidence={url:ev.url,name:ev.name};
-    S.records.push(rec);
-    year=fy($("start").value);save();
-    $("reason").value="";$("evidence").value="";$("preview").textContent="บันทึกแล้ว ✓";render();
-  }catch(e){$("preview").textContent="ผิดพลาด: "+e.message}
-  finally{saving=false;$("add").disabled=false}
-};
-// ---------- แนบ/เปลี่ยนไฟล์หลักฐานทีหลัง ----------
-let evTarget=null;
-const evPick=document.createElement("input");
-evPick.type="file";evPick.accept=".pdf,.jpg,.jpeg,.png,.bmp";evPick.style.display="none";
-document.body.appendChild(evPick);
-$("rows").addEventListener("click",e=>{
-  const b=e.target.closest("[data-ev]");
-  if(!b||!CAN_EDIT||saving)return;
-  evTarget=b.dataset.ev;evPick.value="";evPick.click();
-});
-evPick.addEventListener("change",async()=>{
-  const f=evPick.files[0];
-  if(!f||!evTarget||!CAN_EDIT)return;
-  const id=evTarget;evTarget=null;
-  const rec=S.records.find(r=>r.id===id);
-  if(!rec)return;
-  const ext=f.name.split(".").pop().toLowerCase();
-  if(!EXT_OK.includes(ext)){alert("รองรับเฉพาะไฟล์ PDF, JPG, PNG, BMP");return}
-  if(f.size>MAX_MB*1024*1024){alert("ไฟล์ใหญ่เกิน "+MAX_MB+" MB");return}
-  saving=true;
-  const btn=document.querySelector('[data-ev="'+id+'"]');
-  if(btn){btn.disabled=true;btn.textContent="กำลังอัปโหลด…"}
-  try{
-    const ev=await uploadEv(f);
-    rec.evidence={url:ev.url,name:ev.name};
-    save();render();
-  }catch(e){alert("อัปโหลดไม่สำเร็จ: "+e.message);render()}
-  finally{saving=false}
-});
-$("rows").onclick=e=>{if(!CAN_EDIT)return;const b=e.target.closest("[data-id]");if(!b)return;if(b.dataset.arm!=="1"){b.dataset.arm="1";b.textContent="ลบ?";setTimeout(()=>{b.dataset.arm="";b.textContent="✕"},3000);return}S.records=S.records.filter(r=>r.id!==b.dataset.id);save();render()};
-$("year").onchange=e=>{year=+e.target.value;render()};
-$("filter").onchange=render;
-$("person").onchange=e=>{S.cur=e.target.value;render()};
-let suppress=false;
-$("team-body").onclick=e=>{if(suppress)return;const t=e.target.closest("[data-p]");if(t){S.cur=t.dataset.p;render()}};
-let drag=null;
-$("team-body").addEventListener("pointerdown",e=>{if(!CAN_EDIT||e.button!==0)return;const tr=e.target.closest("tr[data-p]");if(tr)drag={tr,y:e.clientY,on:false}});
-window.addEventListener("pointermove",e=>{
-  if(!drag)return;
-  if(!drag.on){if(Math.abs(e.clientY-drag.y)<5)return;drag.on=true;drag.tr.style.opacity=".5";document.body.style.cursor="grabbing"}
-  for(const r of $("team-body").querySelectorAll("tr[data-p]")){
-    if(r===drag.tr)continue;const b=r.getBoundingClientRect();
-    if(e.clientY>b.top&&e.clientY<b.bottom){const mid=b.top+b.height/2,pos=drag.tr.compareDocumentPosition(r);
-      if(e.clientY>mid&&(pos&Node.DOCUMENT_POSITION_FOLLOWING))r.after(drag.tr);
-      else if(e.clientY<mid&&(pos&Node.DOCUMENT_POSITION_PRECEDING))r.before(drag.tr);
-      break}
-  }
-});
-const endDrag=()=>{
-  if(!drag)return;const d=drag;drag=null;document.body.style.cursor="";
-  if(d.on){const ids=[...$("team-body").querySelectorAll("tr[data-p]")].map(r=>r.dataset.p);
-    S.people=ids.map(id=>S.people.find(p=>p.id===id));save();suppress=true;setTimeout(()=>suppress=false,80);render()}
-};
-window.addEventListener("pointerup",endDrag);window.addEventListener("pointercancel",endDrag);
-$("padd").onclick=()=>{if(!CAN_EDIT)return;const n=$("pname").value.trim();if(!n)return;const p={id:"p"+Date.now(),name:n,quota:Object.assign({},DQ),aid:$("pdetail").checked};S.people.push(p);S.cur=p.id;$("pname").value="";$("pdetail").checked=false;save();render()};
-let armed=0;$("pdel").onclick=()=>{if(!CAN_EDIT||S.cur==="all")return;if(!armed){armed=1;$("pdel").textContent="กดอีกครั้งเพื่อยืนยัน";setTimeout(()=>{armed=0;$("pdel").textContent="ลบคนที่เลือก"},3000);return}armed=0;$("pdel").textContent="ลบคนที่เลือก";S.records=S.records.filter(r=>r.pid!==S.cur);S.people=S.people.filter(p=>p.id!==S.cur);S.cur="all";save();render()};
-["start","end","we","half"].forEach(i=>$(i).addEventListener("change",()=>{if(i==="start"&&(!$("end").value||$("end").value<$("start").value))$("end").value=$("start").value;prev()}));
-K.forEach(k=>$("q-"+k).addEventListener("input",e=>{if(!CAN_EDIT)return;const P=S.people.find(p=>p.id===S.cur);if(!P)return;P.quota[k]=Math.max(0,+e.target.value||0);save();render()}));
-$("psel").addEventListener("change",e=>{if(!CAN_EDIT)return;const P=S.people.find(p=>p.id===S.cur);if(!P)return;P.aid=e.target.checked;save();render()});
-$("pren").onclick=()=>{
-  if(!CAN_EDIT)return;
-  const P=S.people.find(p=>p.id===S.cur);if(!P)return;
-  const n=$("prename").value.trim();
-  if(!n){alert("กรุณากรอกชื่อ");return}
-  if(S.people.some(p=>p.id!==P.id&&p.name===n)){alert("มีชื่อนี้อยู่แล้ว");return}
-  P.name=n;save();render();
-};
-$("prename").addEventListener("keydown",e=>{if(e.key==="Enter")$("pren").click()});
-// ---------- ปุ่มเข้า/ออกโหมดแก้ไข ----------
-$("login").onclick=()=>{
-  if(CAN_EDIT){CAN_EDIT=false;PASS="";setRO();return}
-  if(!LOADED){alert("กำลังโหลดข้อมูล กรุณารอสักครู่");return}
-  const p=prompt("รหัสผ่านสำหรับแก้ไข");if(!p)return;
-  google.script.run
-    .withSuccessHandler(ok=>{if(ok){CAN_EDIT=true;PASS=p;setRO()}else alert("รหัสผ่านไม่ถูกต้อง")})
-    .withFailureHandler(e=>alert(e.message))
-    .checkPass(p);
-};
-
-// ---------- เริ่มต้น ----------
-$("start").value=$("end").value=iso(new Date());prev();setRO();render();
-google.script.run
-  .withSuccessHandler(raw=>{
-    try{if(raw)Object.assign(S,JSON.parse(raw))}catch(e){}
-    S.cur="all";normalize();LOADED=true;$("loading").remove();render();
-  })
-  .withFailureHandler(e=>{$("loading").textContent="โหลดข้อมูลไม่สำเร็จ: "+e.message})
-  .getData();
+function hasFont(n){const c=document.createElement('canvas').getContext('2d'),t='กขคงจฉชญฏ AaBbWw๑๒๓';c.font='40px monospace';const a=c.measureText(t).width;c.font='40px "'+n+'",monospace';return c.measureText(t).width!==a}
+if(!['TH SarabunIT๙','THSarabunIT๙','TH Sarabun IT๙','TH Sarabun New','THSarabunNew','TH SarabunPSK'].some(hasFont)){document.documentElement.dataset.fb=1;document.getElementById('fw').hidden=false}
+function fit(){const w=document.querySelector('.wrap').clientWidth,s=Math.min(1,(w-2)/794);document.getElementById('pv').style.zoom=s;}
+function dots(){const pv=document.getElementById('pv'),z=pv.style.zoom;pv.style.zoom=1;document.querySelectorAll('.dd').forEach(d=>{const c=d.parentElement;if(!c.offsetWidth)return;d.style.width='0px';const cr=c.getBoundingClientRect(),r=d.getBoundingClientRect();d.style.width=Math.max(0,cr.right-r.left-1)+'px'});document.querySelectorAll('.one,.sg').forEach(o=>{o.style.fontSize='';if(!o.offsetWidth)return;let s=1;while(o.scrollWidth>o.clientWidth+1&&s>.6){s-=.04;o.style.fontSize='calc(16pt*var(--k)*'+s+')'}});pv.style.zoom=z}
+addEventListener('resize',fit);addEventListener('beforeprint',dots);if(document.fonts)document.fonts.ready.then(dots);
+document.getElementById('pdf').addEventListener('click',()=>{try{window.print()}catch(e){alert('เปิดลิงก์ในแท็บใหม่แล้วกดพิมพ์อีกครั้ง')}});
+render();fit();
 </script>
 </body>
 </html>
