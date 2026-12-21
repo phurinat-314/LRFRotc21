@@ -105,7 +105,6 @@ const M=['มกราคม','กุมภาพันธ์','มีนาค�
 const MA=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
 const now=new Date(),BE=now.getFullYear()+543;
 const S={d_d:now.getDate(),d_m:now.getMonth()+1,d_y:BE,abroad:false,type:'kit'};
-const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])).replace(/ {2,}/g,m=>'\u00a0'.repeat(m.length));
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])).replace(/ {2,}/g,m=>'\u00a0'.repeat(m.length)).replace(/[0-9]/g,d=>'๐๑๒๓๔๕๖๗๘๙'[d]);
 const G=[
 ['ข้อมูลผู้ลา (หน้า 1 ด้านหน้า)',[['date','d','วันที่ เดือน พ.ศ. ที่นำเรียน'],['text','name','ยศ ชื่อ สกุล'],['text','pos','ตำแหน่ง'],['text','sig','ชื่อ สกุล ใต้ลายเซ็น (ถ้าเว้นว่างจะใช้ชื่อด้านบน)']]],
