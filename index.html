@@ -106,6 +106,7 @@ const MA=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.�
 const now=new Date(),BE=now.getFullYear()+543;
 const S={d_d:now.getDate(),d_m:now.getMonth()+1,d_y:BE,abroad:false,type:'kit'};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])).replace(/ {2,}/g,m=>'\u00a0'.repeat(m.length));
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])).replace(/ {2,}/g,m=>'\u00a0'.repeat(m.length)).replace(/[0-9]/g,d=>'๐๑๒๓๔๕๖๗๘๙'[d]);
 const G=[
 ['ข้อมูลผู้ลา (หน้า 1 ด้านหน้า)',[['date','d','วันที่ เดือน พ.ศ. ที่นำเรียน'],['text','name','ยศ ชื่อ สกุล'],['text','pos','ตำแหน่ง'],['text','sig','ชื่อ สกุล ใต้ลายเซ็น (ถ้าเว้นว่างจะใช้ชื่อด้านบน)']]],
 ['รายละเอียดการลา',[['text','reason','ขออนุญาตลาหยุดราชการเพื่อ (ใบลากิจ)'],['text','days','มีกำหนดลา (วัน)'],['date','f','ตั้งแต่วันที่ เดือน พ.ศ.'],['date','t','จนถึงวันที่ เดือน พ.ศ.'],['text','h','ในระหว่างลาป่วยนี้ได้รักษาตัวอยู่ที่'],['text','rd','ถนน'],['text','sd','ตำบล'],['text','am','อำเภอ'],['text','place','ในระหว่างนี้จะไปที่ (สถานที่)'],['text','prov','จังหวัด'],['date','g','ไปในวันที่ เดือน พ.ศ.'],['date','b','และจะกลับในวันที่ เดือน พ.ศ.']]],['ตารางนำเสนอ (หน้า 2 ด้านหลัง) – ผู้นำเสนอคนที่ 1 / หัวหน้าสายงาน *หากไม่มี ไม่ต้องใส่*',[['text','p1_r','ยศ'],['text','p1_n','ชื่อ สกุล (ระบบใส่วงเล็บให้)'],['area','p1_p','ตำแหน่ง (ขึ้นบรรทัดใหม่ได้ไม่เกิน 3 บรรทัด)']]]];
@@ -149,7 +150,7 @@ const flc=(v,g)=>`<span class="fl" style="flex:${g};text-align:center">&nbsp;${e
 const dtf=(p,t)=>lb(t)+flc(S[p+'_d'],.7)+lb('เดือน')+flc(MA[S[p+'_m']-1],1.6)+lb('พ.ศ.')+flc(S[p+'_y'],1.1);
 const row=(h,c='')=>`<div class="one ${c}">${h}</div>`;
 const dates=()=>row(lb('มีกำหนด')+fl(S.days,.8)+lb('วัน&nbsp;')+dtf('f','ตั้งแต่วันที่')+dtf('t','จนถึงวันที่'),'n')+row(lb('ในระหว่างลานี้ กระผม/ดิฉัน จะไปที่')+fl(S.place,2)+lb('จังหวัด')+fl(S.prov,1.3),'n')+row(dtf('g','ในวันที่')+dtf('b','และจะกลับในวันที่'),'n');
-const FT='<div class="ft">(พิมพ์ตามระเบียบ ทบ. ว่าด้วยการลา พ.ศ. 2556)</div>';
+const FT='<div class="ft">(พิมพ์ตามระเบียบ ทบ. ว่าด้วยการลา พ.ศ. ๒๕๕๖)</div>';
 const kr=`<div style="text-align:center;margin-top:${'6pt'}"></div>`;
 const cell=(n,m)=>{let o=[];for(let i=0;i<n;i++)o.push('');for(const k in m)o[k]=m[k];return o.map(x=>{x=Array.isArray(x)?x:[x,''];return `<div class="l ${x[1]}">${esc(x[0])||' '}</div>`}).join('')};
 function applyType(){const T=S.type;[['p1','kit'],['p2','rest'],['p4','sick']].forEach(([i,t])=>document.getElementById(i).classList.toggle('off',T!=t));document.querySelectorAll('.seg button').forEach(b=>{const on=b.dataset.t==T;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
